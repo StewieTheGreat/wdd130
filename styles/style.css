@@ -1,0 +1,292 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #1e1a17;
+    color: #f3e9dc;
+    font-family: "Open Sans", Arial, sans-serif;
+    line-height: 1.6;
+}
+
+header {
+    display: grid;
+    grid-template-columns: 90px 1fr;
+    align-items: center;
+    gap: 20px;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+header img {
+    width: 90px;
+    height: 90px;
+}
+
+h1,
+h2,
+h3 {
+    font-family: "Montserrat", Arial, sans-serif;
+}
+
+h1 {
+    margin: 0;
+    color: #e8a33d;
+    font-size: 2.5rem;
+}
+
+h2 {
+    color: #e8a33d;
+}
+
+a {
+    color: #f0ad45;
+}
+
+a:hover {
+    color: #f3e9dc;
+}
+
+nav {
+    background-color: #2e2723;
+    border-top: 3px solid #e8a33d;
+    border-bottom: 3px solid #e8a33d;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 15px 20px;
+    list-style: none;
+}
+
+nav a {
+    color: #f3e9dc;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #e8a33d;
+}
+
+main {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 25px;
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+section,
+aside {
+    padding: 25px;
+    background-color: #2e2723;
+    border: 1px solid #55463d;
+    border-radius: 8px;
+}
+
+.hero {
+    display: flex;
+    min-height: 300px;
+    grid-column: 1 / 3;
+    flex-direction: column;
+    justify-content: center;
+    padding: 40px;
+    background-image: linear-gradient(rgba(30, 26, 23, 0.35), rgba(30, 26, 23, 0.35)), url("../images/hero.webp");
+    background-position: center;
+    background-size: cover;
+    border: 0;
+    text-align: center;
+}
+
+.page-heading {
+    grid-column: 1 / 3;
+    text-align: center;
+}
+
+.page-heading h2 {
+    margin-top: 0;
+}
+
+.hero h2 {
+    margin: 0;
+    color: #f3e9dc;
+    font-size: 2.2rem;
+}
+
+.hero p {
+    font-size: 1.1rem;
+}
+
+.ice-list {
+    display: grid;
+    grid-column: 1 / 3;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.ice-card {
+    padding: 20px;
+    background-color: #1e1a17;
+    border: 1px solid #55463d;
+    border-radius: 6px;
+}
+
+.ice-card h3 {
+    margin-top: 0;
+}
+
+.ice-card p:last-child {
+    margin-bottom: 0;
+}
+
+.ice-card code {
+    color: #e8a33d;
+}
+
+.about {
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    gap: 25px;
+    align-items: center;
+}
+
+.about img {
+    width: 200px;
+    height: 200px;
+    border: 5px solid #e8a33d;
+}
+
+.about h2 {
+    margin-top: 0;
+}
+
+.quick-links h3 {
+    margin-top: 0;
+    color: #e8a33d;
+}
+
+.quick-links li {
+    margin-bottom: 10px;
+}
+
+.assignments,
+.contact {
+    grid-column: 1 / 3;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+caption {
+    margin-bottom: 10px;
+    color: #a8968a;
+    text-align: left;
+}
+
+th,
+td {
+    padding: 12px;
+    border: 1px solid #a8968a;
+    text-align: left;
+}
+
+th {
+    background-color: #e8a33d;
+    color: #1e1a17;
+}
+
+form {
+    max-width: 650px;
+}
+
+fieldset {
+    display: grid;
+    gap: 8px;
+    padding: 20px;
+    border: 1px solid #a8968a;
+}
+
+legend {
+    padding: 0 8px;
+    color: #e8a33d;
+    font-weight: 600;
+}
+
+input,
+textarea {
+    margin-bottom: 10px;
+    padding: 10px;
+    background-color: #f3e9dc;
+    border: 1px solid #a8968a;
+    border-radius: 4px;
+    font: inherit;
+}
+
+button {
+    width: 100px;
+    padding: 10px;
+    background-color: #d9643a;
+    color: #1e1a17;
+    border: 0;
+    border-radius: 4px;
+    font-weight: 600;
+}
+
+button:hover {
+    background-color: #e8a33d;
+}
+
+footer {
+    padding: 25px;
+    background-color: #2e2723;
+    color: #a8968a;
+    text-align: center;
+}
+
+@media (max-width: 700px) {
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+
+    main {
+        display: block;
+    }
+
+    section,
+    aside {
+        margin-bottom: 25px;
+    }
+
+    .about {
+        display: block;
+    }
+
+    .ice-list {
+        display: block;
+    }
+
+    .ice-card {
+        margin-bottom: 20px;
+    }
+
+    .about img {
+        display: block;
+        margin: 0 auto 20px;
+    }
+
+    .assignments {
+        overflow-x: auto;
+    }
+}

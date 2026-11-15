@@ -1,0 +1,107 @@
+/* Halloween page styles - "Haunted Candy Night" theme */
+
+/* Google Fonts: a creepy font for headings and a readable font for text */
+@import url('https://fonts.googleapis.com/css2?family=Creepster&family=Nunito:wght@400;700&display=swap');
+
+/* Whole page background and default text */
+body {
+    background-color: #12061f;
+    color: #f3e9ff;
+    font-family: 'Nunito', Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Center the page content and give it a spooky frame */
+#wrapper {
+    max-width: 900px;
+    margin: 0 auto;
+    background-color: #1f0d33;
+    border: 4px solid #ff7518;
+    border-radius: 20px;
+}
+
+/* ---------- Header and Navigation ---------- */
+header {
+    background-color: #000000;
+    border-bottom: 4px dashed #7fff00;
+    border-radius: 16px 16px 0 0;
+}
+
+nav ul {
+    display: flex;
+    justify-content: space-around;
+    list-style-type: none;
+    margin: 0;
+    padding: 15px;
+}
+
+nav li {
+    color: #7fff00;
+    font-family: 'Creepster', cursive;
+    font-size: 1.5em;
+    letter-spacing: 2px;
+    padding: 5px 15px;
+    border-radius: 10px;
+}
+
+nav li:hover {
+    background-color: #ff7518;
+    color: #000000;
+}
+
+/* ---------- Main content ---------- */
+main {
+    padding: 20px 30px;
+}
+
+h1 {
+    font-family: 'Creepster', cursive;
+    font-size: 4em;
+    color: #ff7518;
+    text-align: center;
+    margin: 10px 0 20px 0;
+    text-shadow: 3px 3px 0 #000000;
+}
+
+/* Make the picture fit the page and look like a framed painting */
+img {
+    display: block;
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto 30px auto;
+    border: 8px solid #6a0dad;
+    border-radius: 15px;
+}
+
+/* Each section looks like a little spooky card */
+section {
+    background-color: #2e1450;
+    border-left: 8px solid #ff7518;
+    border-radius: 10px;
+    padding: 10px 20px;
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-family: 'Creepster', cursive;
+    font-size: 2.2em;
+    color: #7fff00;
+    margin: 5px 0;
+    letter-spacing: 2px;
+}
+
+p {
+    font-size: 1.1em;
+    line-height: 1.6;
+}
+
+/* ---------- Footer ---------- */
+footer {
+    background-color: #ff7518;
+    color: #000000;
+    text-align: center;
+    font-weight: bold;
+    padding: 15px;
+    border-radius: 0 0 16px 16px;
+}

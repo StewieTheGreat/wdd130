@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Austin Stewart's WDD 130 portal page, a collection of class work and a portfolio.">
+    <meta name="author" content="Austin Stewart">
+    <title>Home | Austin Stewart</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+    <header>
+        <img src="images/logo.png" alt="Austin Stewart logo with the letters AS above a padlock on a shield" width="100" height="100">
+        <h1>Austin Stewart</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="wwr.html">WWR</a></li>
+            <li><a href="ice.html">ICE</a></li>
+            <li><a href="about.html">About Me</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <h2>Welcome to My Portal</h2>
+            <p>A collection of everything I build in WDD 130: Web Fundamentals.</p>
+        </section>
+
+        <section class="about">
+            <img src="images/profile.webp" alt="Placeholder profile picture of Austin Stewart" width="200" height="200">
+            <div>
+                <h2>About Me</h2>
+                <p>Hi, I'm Austin Stewart, a cybersecurity student at Brigham Young University-Idaho. I am taking web development because knowing how websites are built helps me understand how they can be attacked and how to protect them. Building pages with HTML and CSS gives me a better view of the systems I want to keep secure.</p>
+                <p>When I'm not studying, you can find me skiing in the winter or backpacking in the mountains in the summer. <a href="about.html">Read more about me</a>.</p>
+            </div>
+        </section>
+
+        <aside class="quick-links">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="wwr.html">Web Wise Reports (WWR)</a></li>
+                <li><a href="ice.html">In-Class Exercises (ICE)</a></li>
+                <li><a href="design.html">Portal Design Document</a></li>
+                <li><a href="about.html">About Me</a></li>
+            </ul>
+        </aside>
+
+        <section class="assignments">
+            <h2>Class Assignments</h2>
+            <table>
+                <caption>WDD 130 portal page progress checks</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Assignment</th>
+                        <th scope="col">Description</th>
+                        <th scope="col">Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><a href="design.html">Progress Check 100</a></td>
+                        <td>Plan and design: wireframe, logo, colors, and fonts</td>
+                        <td>Complete</td>
+                    </tr>
+                    <tr>
+                        <td>Progress Check 200</td>
+                        <td>Convert the wireframe to semantic HTML</td>
+                        <td>Complete</td>
+                    </tr>
+                    <tr>
+                        <td>Progress Check 300</td>
+                        <td>Style the page with CSS and grid layout</td>
+                        <td>Complete</td>
+                    </tr>
+                    <tr>
+                        <td>Progress Completed</td>
+                        <td>ICE page, About page, and finishing touches</td>
+                        <td>Complete</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section class="contact">
+            <h2>Contact Me</h2>
+            <form action="#" method="post">
+                <fieldset>
+                    <legend>Send me a message</legend>
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" placeholder="Your name" required>
+
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="you@example.com" required>
+
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Write your message here" required></textarea>
+
+                    <button type="submit">Send</button>
+                </fieldset>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Austin Stewart | BYU-Idaho</p>
+    </footer>
+</body>
+</html>
