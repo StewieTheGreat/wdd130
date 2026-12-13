@@ -290,3 +290,22 @@ footer {
         overflow-x: auto;
     }
 }
+
+/* Client Report page: one readable column */
+main.report {
+    display: block;
+    max-width: 800px;
+}
+
+main.report .page-heading {
+    text-align: left;
+    line-height: 1.6;
+}
+
+main.report .page-heading h2 {
+    margin-top: 30px;
+}
+
+main.report .quick-links {
+    margin-top: 25px;
+}
